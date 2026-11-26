@@ -16,9 +16,9 @@ ___
 
 Mi último vídeo : 
 
-<img src="/images/youtube-logo.png" alt="Youtube_logo" width="35">   [Hacking de LLMs: Cuando la IA obedece al malo | Prompt Injection y Laboratorios de PortSwigger](https://youtu.be/L5WkyLphggU)
+<img src="/images/youtube-logo.png" alt="Youtube_logo" width="35">   [Hice 100 Máquinas de HackTheBox. Esto fue lo que aprendí.](https://youtu.be/gDId2CfuhBc)
 
-<img src="/images/copia-de-miniatura-adscan.png" alt="Copia de Miniatura ADSCAN">
+<img src="/images/100-maquinas-htb-2.png" alt="100 máquinas HTB(2)">
 
 ___
 

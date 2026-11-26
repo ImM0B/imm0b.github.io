@@ -2349,6 +2349,17 @@
       "collapsed": true,
       "items": [
         {
+          "text": "PENTESTING DE APLICACIONES",
+          "link": "/youtube/pentesting-de-aplicaciones/",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Así los HACKERS INTERCEPTAN el tráfico de las APPS - SSL PINNING",
+              "link": "/youtube/pentesting-de-aplicaciones/asi-los-hackers-interceptan-el-trafico-de-las"
+            }
+          ]
+        },
+        {
           "text": "PENTESTING EN LA VIDA REAL",
           "link": "/youtube/pentesting-en-la-vida-real/",
           "collapsed": true,
